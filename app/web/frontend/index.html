@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>Multi-Agent AI Character Framework</title>
+    <link rel="stylesheet" href="/frontend/css/app.css">
+</head>
+<body>
+    <div class="app-shell">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-title">MAICF</div>
+                <div class="brand-subtitle">
+                    Multi-Agent AI Character Framework
+                </div>
+            </div>
+
+            <div class="panel-section">
+                <div class="section-title">
+                    Characters
+                </div>
+
+                <div id="character-list">
+                    <div class="empty-state">
+                        Loading...
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-actions">
+                <button id="refresh-characters">
+                    Refresh
+                </button>
+
+                <button id="clear-memory">
+                    Clear Memory
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-panel">
+
+            <header class="topbar">
+                <div>
+                    <h1>Character Runtime</h1>
+                    <div id="runtime-status">
+                        Ready
+                    </div>
+                </div>
+
+                <div class="provider-badge">
+                    Multi-Agent Runtime
+                </div>
+            </header>
+
+            <section
+                id="chat"
+                class="chat-panel"
+            >
+            </section>
+
+            <section class="input-panel">
+                <textarea
+                    id="message-input"
+                    placeholder="Talk to your characters..."
+                    rows="3"
+                ></textarea>
+
+                <button id="send-message">
+                    Send
+                </button>
+            </section>
+
+        </main>
+
+        <aside class="inspector">
+
+            <section class="inspector-section">
+                <div class="section-title">
+                    Memory
+                </div>
+
+                <div id="memory-view">
+                    No memory yet.
+                </div>
+            </section>
+
+            <section class="inspector-section">
+                <div class="section-title">
+                    System
+                </div>
+
+                <div class="system-item">
+                    <span>Router</span>
+                    <strong>Active</strong>
+                </div>
+
+                <div class="system-item">
+                    <span>Memory</span>
+                    <strong>Active</strong>
+                </div>
+
+                <div class="system-item">
+                    <span>Commands</span>
+                    <strong>Active</strong>
+                </div>
+            </section>
+
+        </aside>
+
+    </div>
+
+    <script type="module" src="/frontend/js/app.js"></script>
+</body>
+</html>
