@@ -20,3 +20,15 @@ def test_command_parser_with_argument():
         commands[0].argument
         == "detective | <CASTE> personality"
     )
+
+
+def test_command_parser():
+    parser = CommandParser()
+
+    commands = parser.parse(
+        "<butler:start>"
+    )
+
+    assert len(commands) == 1
+    assert commands[0].character_name == "butler"
+    assert commands[0].action == "start"
