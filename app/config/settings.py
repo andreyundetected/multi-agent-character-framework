@@ -58,3 +58,6 @@ class Settings:
         ).lower()
         == "true"
     )
+
+
+settings = Settings()
