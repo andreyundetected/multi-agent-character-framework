@@ -1,3 +1,4 @@
+from fastapi import HTTPException
 from app.main import build_runtime
 from fastapi.responses import FileResponse
 from pathlib import Path
@@ -28,3 +29,21 @@ def get_characters():
         }
         for character in runtime.registry.all()
     ]
+
+
+def delete_character(
+    name: str,
+):
+    try:
+        runtime.registry.manager.delete(name)
+    except FileNotFoundError as exc:
+        raise HTTPException(
+            status_code=404,
+            detail=str(exc),
+        ) from exc
+
+    runtime.registry.refresh()
+
+    return {
+        "deleted": name
+    }
