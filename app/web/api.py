@@ -47,3 +47,7 @@ def delete_character(
     return {
         "deleted": name
     }
+
+
+class MessageRequest(BaseModel):
+    message: str
