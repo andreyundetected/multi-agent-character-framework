@@ -51,3 +51,35 @@ def delete_character(
 
 class MessageRequest(BaseModel):
     message: str
+
+
+def chat(
+    request: MessageRequest,
+):
+    if not request.message.strip():
+        raise HTTPException(
+            status_code=400,
+            detail="Message cannot be empty.",
+        )
+
+    responses = runtime.handle_user_message(
+        request.message
+    )
+
+    return {
+        "responses": [
+            {
+                "character": item.character,
+                "text": item.text,
+                "commands": [
+                    {
+                        "character_name": command.character_name,
+                        "action": command.action,
+                        "argument": command.argument,
+                    }
+                    for command in item.commands
+                ],
+            }
+            for item in responses
+        ]
+    }
