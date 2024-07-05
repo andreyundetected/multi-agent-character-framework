@@ -83,3 +83,11 @@ def chat(
             for item in responses
         ]
     }
+
+
+def clear_memory():
+    runtime.memory.clear()
+
+    return {
+        "status": "cleared"
+    }
