@@ -98,3 +98,8 @@ def get_memory():
         entry.to_dict()
         for entry in runtime.memory.entries
     ]
+
+
+class CreateCharacterRequest(BaseModel):
+    name: str
+    prompt: str
