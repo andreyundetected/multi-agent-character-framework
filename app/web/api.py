@@ -91,3 +91,10 @@ def clear_memory():
     return {
         "status": "cleared"
     }
+
+
+def get_memory():
+    return [
+        entry.to_dict()
+        for entry in runtime.memory.entries
+    ]
