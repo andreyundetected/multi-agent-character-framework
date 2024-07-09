@@ -103,3 +103,21 @@ def get_memory():
 class CreateCharacterRequest(BaseModel):
     name: str
     prompt: str
+
+
+def create_character(
+    request: CreateCharacterRequest,
+):
+    character = runtime.registry.manager.create(
+        request.name,
+        request.prompt,
+    )
+
+    runtime.registry.refresh()
+
+    return {
+        "name": character.name,
+        "caste": character.caste,
+        "aliases": character.aliases,
+        "summary": character.summary,
+    }
