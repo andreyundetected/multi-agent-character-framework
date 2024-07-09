@@ -1,3 +1,4 @@
+from dotenv import load_dotenv
 
 
 class Settings:
@@ -61,3 +62,6 @@ class Settings:
 
 
 settings = Settings()
+
+
+load_dotenv()
