@@ -42,3 +42,7 @@ def main():
                 f"\n{response['character']}: "
                 f"{response['response']}\n"
             )
+
+
+if __name__ == "__main__":
+    main()
