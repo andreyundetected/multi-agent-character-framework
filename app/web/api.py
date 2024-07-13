@@ -1,3 +1,4 @@
+from fastapi import FastAPI
 from fastapi import HTTPException
 from app.main import build_runtime
 from fastapi.responses import FileResponse
@@ -121,3 +122,9 @@ def create_character(
         "aliases": character.aliases,
         "summary": character.summary,
     }
+
+
+app = FastAPI(
+    title="Multi-Agent AI Character Framework",
+    version="1.0.0",
+)
