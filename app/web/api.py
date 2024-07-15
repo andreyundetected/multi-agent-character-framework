@@ -1,3 +1,4 @@
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI
 from fastapi import HTTPException
 from app.main import build_runtime
@@ -127,4 +128,13 @@ def create_character(
 app = FastAPI(
     title="Multi-Agent AI Character Framework",
     version="1.0.0",
+)
+
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
