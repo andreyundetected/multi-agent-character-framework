@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-agent-ai-character-framework"
+version = "1.0.0"
+description = "A modular framework for persistent AI characters, shared memory, agent routing, commands, and pluggable LLM providers."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "openai>=1.50.0",
+    "requests>=2.32.0",
+    "python-dotenv>=1.0.1",
+    "SpeechRecognition>=3.10.4",
+    "deep-translator>=1.11.4",
+    "gTTS>=2.5.3",
+    "playsound>=1.3.0",
+    "PyAudio>=0.2.14",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
