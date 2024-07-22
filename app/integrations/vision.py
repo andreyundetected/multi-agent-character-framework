@@ -1,7 +1,6 @@
-from pathlib import Path
+from __future__ import annotations
 import base64
-
-
+from pathlib import Path
 
 def image_to_data_url(
     image_path: str,

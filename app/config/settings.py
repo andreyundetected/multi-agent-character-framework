@@ -1,6 +1,11 @@
+from __future__ import annotations
+from dataclasses import dataclass
+import os
 from dotenv import load_dotenv
 
+load_dotenv()
 
+@dataclass(frozen=True)
 class Settings:
     openai_api_key: str = os.getenv("OPENAI_API_KEY", "")
     openai_model: str = os.getenv("OPENAI_MODEL", "gpt-4o")
@@ -60,8 +65,4 @@ class Settings:
         == "true"
     )
 
-
 settings = Settings()
-
-
-load_dotenv()

@@ -1,4 +1,9 @@
-
+from __future__ import annotations
+from app.core.character import Character
+from app.core.character_manager import CharacterManager
+from app.core.registry import CharacterRegistry
+from app.memory.manager import MemoryManager
+from app.prompts.templates import DEFAULT_COMMAND_RULES
 
 class PromptBuilder:
     def __init__(

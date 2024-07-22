@@ -1,4 +1,8 @@
-
+from __future__ import annotations
+import os
+import tempfile
+from gtts import gTTS
+from playsound import playsound
 
 class TextToSpeech:
     def speak(

@@ -1,4 +1,8 @@
-
+from __future__ import annotations
+from typing import Any
+from openai import OpenAI
+from app.config.settings import Settings
+from app.providers.base import LLMProvider
 
 class OpenAIProvider(LLMProvider):
     def __init__(

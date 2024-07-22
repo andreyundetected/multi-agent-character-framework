@@ -1,7 +1,5 @@
 from app.core.character_manager import CharacterManager
 
-
-
 def test_character_manager_discovers_character(
     tmp_path,
 ):

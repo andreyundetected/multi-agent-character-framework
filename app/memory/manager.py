@@ -1,4 +1,6 @@
-
+from __future__ import annotations
+from app.memory.models import MemoryEntry
+from app.memory.storage import JsonMemoryStorage
 
 class MemoryManager:
     def __init__(

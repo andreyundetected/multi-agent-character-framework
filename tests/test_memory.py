@@ -1,7 +1,5 @@
-from app.memory.storage import JsonMemoryStorage
 from app.memory.manager import MemoryManager
-
-
+from app.memory.storage import JsonMemoryStorage
 
 def test_memory_persists(
     tmp_path,

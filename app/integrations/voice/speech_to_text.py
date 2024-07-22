@@ -1,4 +1,5 @@
-
+from __future__ import annotations
+import speech_recognition as sr
 
 class SpeechToText:
     def __init__(

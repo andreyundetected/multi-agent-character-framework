@@ -1,10 +1,20 @@
+from __future__ import annotations
+from dataclasses import dataclass
+from app.core.character import Character
+from app.core.commands import (
+    CharacterCommand,
+    CommandExecutor,
+    CommandParser,
+)
+from app.memory.manager import MemoryManager
+from app.prompts.builder import PromptBuilder
+from app.providers.base import LLMProvider
 
-
+@dataclass
 class CharacterResponse:
     character: str
     text: str
     commands: list[CharacterCommand]
-
 
 class CharacterExecutor:
     def __init__(

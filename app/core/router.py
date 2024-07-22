@@ -1,4 +1,7 @@
-
+from __future__ import annotations
+import re
+from app.core.character import Character
+from app.core.registry import CharacterRegistry
 
 class CharacterRouter:
     def __init__(

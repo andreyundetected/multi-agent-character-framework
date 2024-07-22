@@ -1,4 +1,6 @@
-
+from __future__ import annotations
+from app.core.character import Character
+from app.core.character_manager import CharacterManager
 
 class CharacterRegistry:
     def __init__(

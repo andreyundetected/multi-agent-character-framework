@@ -1,5 +1,3 @@
-
-
 DEFAULT_COMMAND_RULES = """
 Commands use this exact syntax:
 

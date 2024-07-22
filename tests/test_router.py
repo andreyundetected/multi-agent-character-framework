@@ -1,6 +1,6 @@
-from app.core.router import CharacterRouter
 from app.core.character import Character
-
+from app.core.registry import CharacterRegistry
+from app.core.router import CharacterRouter
 
 class FakeRegistry:
     def __init__(self, characters):
@@ -8,7 +8,6 @@ class FakeRegistry:
 
     def all(self):
         return self._characters
-
 
 def test_router_matches_aliases_in_order():
     characters = [

@@ -1,10 +1,11 @@
-from app.providers.openai import OpenAIProvider
-from app.providers.local_server import LocalServerProvider
-from app.providers.llama_cpp import LlamaCppProvider
-from app.providers.base import LLMProvider
+from __future__ import annotations
 from app.config.settings import Settings
-
-
+from app.providers.base import LLMProvider
+from app.providers.llama_cpp import LlamaCppProvider
+from app.providers.local_server import (
+    LocalServerProvider,
+)
+from app.providers.openai import OpenAIProvider
 
 def create_provider(
     settings: Settings,

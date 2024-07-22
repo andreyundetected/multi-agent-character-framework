@@ -1,10 +1,17 @@
+from __future__ import annotations
+from dataclasses import dataclass
+import re
+from app.core.character_manager import CharacterManager
+from app.core.registry import CharacterRegistry
+from app.memory.manager import MemoryManager
+from app.prompts.builder import PromptBuilder
+from app.providers.base import LLMProvider
 
-
+@dataclass
 class CharacterCommand:
     character_name: str
     action: str
     argument: str = ""
-
 
 class CommandParser:
     PATTERN = re.compile(
@@ -42,7 +49,6 @@ class CommandParser:
             )
 
         return commands
-
 
 class CommandExecutor:
     def __init__(
